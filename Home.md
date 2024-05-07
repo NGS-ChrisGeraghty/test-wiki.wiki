@@ -33,7 +33,7 @@ The identity Azure Sentinel Content Deployment App (GUID) needs to be granted Lo
 
 ### Local Content 
 
-The easiest methods to create content to store in thie repo are:
+The easiest methods to create content to store in this repo are:
 * Exporting rules from the GUI
 
     <img src="img/sentinel-export.png"  width="1000" title="sentinel export" alt="export analytics rule">
@@ -82,5 +82,5 @@ The permissions granted should be scoped only to this repo, and requires the fol
 Once the token is created, copy its value and store that in the [repo actions secret](https://github.com/BedeGaming/sentinel-config/settings/secrets/actions) "SYNC_SCRIPT_PAT"  
 <strong>n.b. This token will require periodic replacement</strong>
 
-# Refs
+
 [Sentinel Repo]: https://github.com/Azure/Azure-Sentinel
