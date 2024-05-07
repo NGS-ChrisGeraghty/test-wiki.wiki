@@ -44,15 +44,15 @@ The easiest methods to create content to store in thie repo are:
     Content can be created from detection rules stored in the [Sentinel Repo][Sentinel Repo].
     These rules are provided as YAML, however can be converted into ARM templates via powershell scripts stored within our repo.
 
-    1. Load powershell functions for conversion
+    1. Load powershell functions for conversion  
         `. .\ConvertAnalyticsRuleFromYamlToArm.ps1`
-    2. Convert yaml content
+    2. Convert yaml content  
         `ConvertAnalyticsRuleFromYamlToArm -inputFilePath <yaml filename> -outputFilePath <json filename>`
 
 
 ### SubRepo
 
-The ASIM submodule is checked out at a specific commit, to pull in changes from the [Sentinel Repo][Sentinel Repo] issue:
+The ASIM submodule is checked out at a specific commit, to pull in changes from the [Sentinel Repo][Sentinel Repo] issue:  
 `git submodule update --remote`
 
 ## Implementation
@@ -79,7 +79,7 @@ The permissions granted should be scoped only to this repo, and requires the fol
 |Repo|Workflows|Read-Write|
 |Repo|Metadata|Read-Only|
 
-Once the token is created, copy its value and store that in the [repo actions secret](https://github.com/BedeGaming/sentinel-config/settings/secrets/actions) "SYNC_SCRIPT_PAT"
+Once the token is created, copy its value and store that in the [repo actions secret](https://github.com/BedeGaming/sentinel-config/settings/secrets/actions) "SYNC_SCRIPT_PAT"  
 <strong>n.b. This token will require periodic replacement</strong>
 
 # Refs
