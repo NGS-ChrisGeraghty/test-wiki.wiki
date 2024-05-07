@@ -68,7 +68,7 @@ This can be acheieved automatically via another automation workflow.
 ### Script Autoreplacement
 
 The workflow 'ReplaceScript.yml' will automatically validate whether all workflow powershell scripts have been replaced with NGS' version.
-To commit changes to files which belong to workflows more permssions are required, these are granted via a ["Fine-Grained Personal Access Token"](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-fine-grained-personal-access-token)
+To commit changes to files which belong to workflows more permissions are required, these are granted via a ["Fine-Grained Personal Access Token"](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-fine-grained-personal-access-token)
 
 The permissions granted should be scoped only to this repo, and requires the following:
 |Scope|Permission|Value|
