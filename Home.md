@@ -9,21 +9,21 @@ Microsoft's documentation provides information for:
 ## Modification
 
 The original script:
-1. Enumerates all template files within the repo
-2. Compares file hashes in Github against previous deployments to detect new content
-3. Deploys new content to Sentinel utilising powershell's [`New-AzResourceGroupDeployment`](https://learn.microsoft.com/en-us/powershell/module/az.resources/new-azresourcegroupdeployment?view=azps-11.5.0) cmdlet
-4. Stores hashes of successfully deployed templates in a csv in a separate branch
+1. Enumerates all template files within the repo.
+2. Compares file hashes in Github against previous deployments to detect new content.
+3. Deploys new content to Sentinel utilising powershell's [`New-AzResourceGroupDeployment`](https://learn.microsoft.com/en-us/powershell/module/az.resources/new-azresourcegroupdeployment?view=azps-11.5.0) cmdlet.
+4. Stores hashes of successfully deployed templates in a csv in a separate branch.
 
 This capability has been expanded from Microsoft's script to:
-1. Register Microsoft's [Sentinel Repo][Sentinel Repo] as a [submodule](https://git-scm.com/docs/gitsubmodules)
-2. Configure git to allow pattern-based sparse checkouts
-3. Checkout content for the submodule, limited to objects matching /Parsers/ASim*
-4. Retrieve content hashes from Microsoft's [Sentinel Repo][Sentinel Repo] in github for comparison
-5. Define specific mandatory parameter values required by the [Sentinel Repo][Sentinel Repo] content
+1. Register Microsoft's [Sentinel Repo][Sentinel Repo] as a [submodule](https://git-scm.com/docs/gitsubmodules).
+2. Configure git to allow pattern-based sparse checkouts.
+3. Checkout content for the submodule, limited to objects matching `/Parsers/ASim*`.
+4. Retrieve content hashes from Microsoft's [Sentinel Repo][Sentinel Repo] in github for comparison.
+5. Define specific mandatory parameter values required by the [Sentinel Repo][Sentinel Repo] content.
 
 
-Templates provided in the [Sentinel Repo][Sentinel Repo] have a different structure to those exported by Sentinel itself, requiring additional permissions to deploy:
-Each linked Sentinel instace creates a workflow file, the name attribute inside the workflow's yaml file provides GUID to Sentinel instance mapping.
+Templates provided in the [Sentinel Repo][Sentinel Repo] have a different structure to those exported by Sentinel itself, requiring additional permissions to deploy.
+Each linked Sentinel instance creates a workflow file, the name attribute inside the workflow's yaml file provides GUID to Sentinel instance mapping.
 The identity Azure Sentinel Content Deployment App (GUID) needs to be granted Log Analytics Contributor rights.
     <img src="img/log-analytics-perms.png"  width="1000" title="sentinel app perms" alt="sentinel app perms">
 
@@ -44,9 +44,9 @@ The easiest methods to create content to store in this repo are:
     Content can be created from detection rules stored in the [Sentinel Repo][Sentinel Repo].
     These rules are provided as YAML, however can be converted into ARM templates via powershell scripts stored within our repo.
 
-    1. Load powershell functions for conversion  
+    1. Load powershell functions for conversion.  
         `. .\ConvertAnalyticsRuleFromYamlToArm.ps1`
-    2. Convert yaml content  
+    2. Convert yaml content.  
         `ConvertAnalyticsRuleFromYamlToArm -inputFilePath <yaml filename> -outputFilePath <json filename>`
 
 
@@ -68,7 +68,7 @@ This can be acheieved automatically via another automation workflow.
 ### Script Autoreplacement
 
 The workflow 'ReplaceScript.yml' will automatically validate whether all workflow powershell scripts have been replaced with NGS' version.
-To commit changes to files which belong to workflows more permissions are required, these are granted via a ["Fine-Grained Personal Access Token"](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-fine-grained-personal-access-token)
+To commit changes to files belonging to workflows, more permissions are required; these are granted via a ["Fine-Grained Personal Access Token"](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-fine-grained-personal-access-token).
 
 The permissions granted should be scoped only to this repo, and requires the following:
 |Scope|Permission|Value|
@@ -80,7 +80,7 @@ The permissions granted should be scoped only to this repo, and requires the fol
 |Repo|Metadata|Read-Only|
 
 Once the token is created, copy its value and store that in the [repo actions secret](https://github.com/BedeGaming/sentinel-config/settings/secrets/actions) "SYNC_SCRIPT_PAT"  
-<strong>n.b. This token will require periodic replacement</strong>
+<strong>n.b. The lifetime of this token is specified during its creation.  An expired token must be replaced, or this workflow will fail.</strong>
 
 
 [Sentinel Repo]: https://github.com/Azure/Azure-Sentinel
