@@ -42,7 +42,7 @@ The easiest methods to create content to store in this repo are:
 * Conversion of community YAML content
 
     Content can be created from detection rules stored in the [Sentinel Repo][Sentinel Repo].
-    These rules are provided as YAML, however can be converted into ARM templates via powershell scripts stored within our repo.
+    These rules are provided as YAML, but can be converted into ARM templates via powershell scripts stored within our repo.
 
     1. Load powershell functions for conversion.  
         `. .\ConvertAnalyticsRuleFromYamlToArm.ps1`
