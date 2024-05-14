@@ -63,7 +63,7 @@ Linking a new Sentinel instance to github automatically creates a workflow for p
 [](https://learn.microsoft.com/en-us/azure/sentinel/ci-cd?tabs=github)
 
 The powershell script deployed for this workflow should be replaced with NGS' updated version (the central copy is in the root of the repo 'sentinel-publish.ps1').
-This can be acheieved automatically via another automation workflow.
+This can be achieved automatically via another automation workflow.
 
 ### Script Autoreplacement
 
