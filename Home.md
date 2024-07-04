@@ -47,17 +47,17 @@ The easiest methods to create content to store in this repo are:
 
     <br>
     2. Edit workbook definition:
-
+    <br>
     <img src="img/edit-workbook.png"  width="500" title="edit-workbook" alt="edit workbook">
 
     <br>
     3. Access code definition:
-
+    <br>
     <img src="img/edit-code.png"  width="500" title="edit-code" alt="edit code">
-
+    <br>
     <br>
     4. Download code as ARM template:
-
+    <br>
     <img src="img/arm-download.png"  width="500" title="ARM-download" alt="download ARM template">
 
     <br>
