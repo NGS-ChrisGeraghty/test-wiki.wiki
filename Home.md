@@ -36,35 +36,35 @@ The identity Azure Sentinel Content Deployment App (GUID) needs to be granted Lo
 The easiest methods to create content to store in this repo are:
 * Exporting rules from the GUI
 
-    <img src="img/sentinel-export.png"  width="1000" title="sentinel export" alt="export analytics rule">
+    <img src="img/sentinel-export.png"  width="1000" title="sentinel export" alt="export analytics rule">  
 
 <br>
 
 * Exporting workbooks from the GUI:
     1. Select and open an existing workbook:
 
-    <img src="img/open-workbook.png"  width="1000" title="open-workbook" alt="open workbook">
+    <img src="img/open-workbook.png"  width="1000" title="open-workbook" alt="open workbook">  
 
     <br>
-    
+
     2. Edit workbook definition:
     <br>
 
-    <img src="img/edit-workbook.png"  width="500" title="edit-workbook" alt="edit workbook">
+    <img src="img/edit-workbook.png"  width="500" title="edit-workbook" alt="edit workbook">  
 
     <br>
 
     3. Access code definition:
     <br>
 
-    <img src="img/edit-code.png"  width="500" title="edit-code" alt="edit code">
+    <img src="img/edit-code.png"  width="500" title="edit-code" alt="edit code">  
 
     <br>
 
     4. Download code as ARM template:
     <br>
 
-    <img src="img/arm-download.png"  width="500" title="ARM-download" alt="download ARM template">
+    <img src="img/arm-download.png"  width="500" title="ARM-download" alt="download ARM template">  
 
     <br>
 * Conversion of community YAML content
