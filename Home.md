@@ -37,24 +37,29 @@ The easiest methods to create content to store in this repo are:
 * Exporting rules from the GUI
 
     <img src="img/sentinel-export.png"  width="1000" title="sentinel export" alt="export analytics rule">
-<br>
+
+    <br>
 
 * Exporting workbooks from the GUI:
     1. Select and open an existing workbook:
 
     <img src="img/open-workbook.png"  width="1000" title="open-workbook" alt="open workbook">
+
     <br>
     2. Edit workbook definition:
 
     <img src="img/edit-workbook.png"  width="500" title="edit-workbook" alt="edit workbook">
+
     <br>
     3. Access code definition:
 
     <img src="img/edit-code.png"  width="500" title="edit-code" alt="edit code">
+
     <br>
     4. Download code as ARM template:
 
     <img src="img/arm-download.png"  width="500" title="ARM-download" alt="download ARM template">
+
     <br>
 * Conversion of community YAML content
 
