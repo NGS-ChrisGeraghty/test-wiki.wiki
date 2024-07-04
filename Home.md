@@ -46,7 +46,7 @@ The easiest methods to create content to store in this repo are:
     <img src="img/open-workbook.png"  width="1000" title="open-workbook" alt="open workbook">  
 
     <br>
-
+    <br/><br/>
     2. Edit workbook definition:
     <br>
 
