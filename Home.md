@@ -44,13 +44,13 @@ The easiest methods to create content to store in this repo are:
     <img src="img/open-workbook.png"  width="1000" title="open-workbook" alt="open workbook">
     
     Edit workbook definition:
-    <img src="img/edit-workbook.png"  width="1000" title="edit-workbook" alt="edit workbook">
+    <img src="img/edit-workbook.png"  width="500" title="edit-workbook" alt="edit workbook">
     
     Access code definition:
-    <img src="img/edit-code.png"  width="1000" title="edit-code" alt="edit code">
+    <img src="img/edit-code.png"  width="500" title="edit-code" alt="edit code">
 
     Download code as ARM template:
-    <img src="img/arm-download.png"  width="1000" title="ARM-download" alt="download ARM template">
+    <img src="img/arm-download.png"  width="500" title="ARM-download" alt="download ARM template">
 
 * Conversion of community YAML content
 
