@@ -43,19 +43,19 @@ The easiest methods to create content to store in this repo are:
     1. Select and open an existing workbook:
 
     <img src="img/open-workbook.png"  width="1000" title="open-workbook" alt="open workbook">
-    
+    <br>
     2. Edit workbook definition:
 
     <img src="img/edit-workbook.png"  width="500" title="edit-workbook" alt="edit workbook">
-    
+    <br>
     3. Access code definition:
 
     <img src="img/edit-code.png"  width="500" title="edit-code" alt="edit code">
-
+    <br>
     4. Download code as ARM template:
 
     <img src="img/arm-download.png"  width="500" title="ARM-download" alt="download ARM template">
-
+    <br>
 * Conversion of community YAML content
 
     Content can be created from detection rules stored in the [Sentinel Repo][Sentinel Repo].
