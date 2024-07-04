@@ -40,20 +40,20 @@ The easiest methods to create content to store in this repo are:
 <br>
 
 * Exporting workbooks from the GUI:
-    Select and open an existing workbook:
+    1. Select and open an existing workbook:
 
     <img src="img/open-workbook.png"  width="1000" title="open-workbook" alt="open workbook">
     
-    Edit workbook definition:
+    2. Edit workbook definition:
 
     <img src="img/edit-workbook.png"  width="500" title="edit-workbook" alt="edit workbook">
     
-    Access code definition:
+    3. Access code definition:
 
     <img src="img/edit-code.png"  width="500" title="edit-code" alt="edit code">
 
-    Download code as ARM template:
-    
+    4. Download code as ARM template:
+
     <img src="img/arm-download.png"  width="500" title="ARM-download" alt="download ARM template">
 
 * Conversion of community YAML content
